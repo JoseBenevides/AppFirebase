@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "624424593213",
+    "project_id": "appsanta-8040f",
+    "storage_bucket": "appsanta-8040f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:624424593213:android:8eeebb2f69085fd0054754",
+        "android_client_info": {
+          "package_name": "br.unisanta.appSanta"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASgBa72lyKEYC9vl0A5Bs9YDO5ptXK33k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
